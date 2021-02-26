@@ -1,0 +1,10 @@
+This page will be a point of entrance for the different Jupyter/IPython notebooks that we will see during our hands-on sessions. These notebooks will be run in Binder.
+
+## Table of content
+* Wiki page with an extensive list of Notebooks and other material. [A gallery of interesting Jupyter Notebooks](https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#introductory-tutorials)
+* Jupyter notebook with examples about Python indexation. [Indexing Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=IndexingPython.ipynb)
+* Jupyter notebook related to our data pre-processing session. [Preprocessing Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=DataPreprocessing.ipynb)
+* Jupyter notebook about linear regression and a simple testing mechanism in machine learning. [Linear Regression Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=HoldOutValidationLinearModels.ipynb)
+* Easy Jupyter notebook with the code to see multicollinearity in your features [multicollinearity](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=Multicollinearity.ipynb)
+* Jupyter notebook about polynomial regression and how to test the best polynomial degree using cross-validation. [Polynomial regression and cross-validation Notebook](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=CrossValidationLinearModels.ipynb)
+* Jupyter notebook about Clustering and the K-means algorithm. [K-means algorithm](https://mybinder.org/v2/gh/MartaVallejo/MachineLearning/main?filepath=K-MeansAlgorithm.ipynb)
