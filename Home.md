@@ -14,7 +14,7 @@ This page will be a point of entrance for the different Jupyter/IPython notebook
 * Another Jupyter notebook that shows how to deal with decision trees. [Decision Trees.](https://mybinder.org/v2/gh/VALE-lab-HWU/MachineLearning/main?labpath=DecisionTreeClassifier.ipynb)
 
 ## Material from previous years (not covered in 2021-22)
-* A Jupyter notebook on traditional neural networks. [Neural networks](https://mybinder.org/v2/gh/VALE-lab-HWU/MachineLearning/main?labpath=DecisionTreeClassifier.ipynb)
+* A Jupyter notebook on traditional neural networks. [Neural networks](https://mybinder.org/v2/gh/VALE-lab-HWU/MachineLearning/main?labpath=ArtificialNeuralNetwork.ipynb)
 
 ## Python information
 * Jupyter notebook with examples about Python indexation. [Indexing Notebook](https://mybinder.org/v2/gh/VALE-lab-HWU/MachineLearning/main?labpath=IndexingPython.ipynb)
